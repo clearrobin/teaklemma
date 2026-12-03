@@ -22,19 +22,31 @@ void collect_triples() {
     (void)total;
 }
 
+void bit_flip() {
+    unsigned int n = 0b1100u;
+    unsigned int flipped = n ^ 0b1111u;
+    (void)flipped;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 extern "C" int lucid_harbor();
-extern "C" void serene_willow();
-extern "C" void swift_grove();
-extern "C" void mellow_kite();
-extern "C" void radiant_summit();
+extern "C" void cobalt_willow();
+extern "C" void radiant_thicket();
+extern "C" void golden_lantern();
 
 int main() {
     double_value();
     digit_count();
     collect_triples();
-    serene_willow();
-    swift_grove();
-    mellow_kite();
-    radiant_summit();
+    bit_flip();
+    shift_left();
+    cobalt_willow();
+    radiant_thicket();
+    golden_lantern();
     return lucid_harbor();
 }
