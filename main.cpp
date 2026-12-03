@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void bit_flip() {
-    unsigned int n = 0b1100u;
-    unsigned int flipped = n ^ 0b1111u;
-    (void)flipped;
-}
-
 void double_value() {
     int x = 21;
     int doubled = x * 2;
@@ -29,19 +23,18 @@ void collect_triples() {
 }
 
 extern "C" int lucid_harbor();
-extern void still_marble();
-extern void silver_thorn();
-extern void silver_signal();
-extern void sable_quartz();
+extern "C" void serene_willow();
+extern "C" void swift_grove();
+extern "C" void mellow_kite();
+extern "C" void radiant_summit();
 
 int main() {
-    bit_flip();
     double_value();
     digit_count();
     collect_triples();
-    still_marble();
-    silver_thorn();
-    silver_signal();
-    sable_quartz();
+    serene_willow();
+    swift_grove();
+    mellow_kite();
+    radiant_summit();
     return lucid_harbor();
 }
